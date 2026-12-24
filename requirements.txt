@@ -5,3 +5,4 @@ plotly
 reportlab
 python-docx
 openpyxl
+requests
