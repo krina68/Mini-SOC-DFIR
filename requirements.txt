@@ -1,0 +1,8 @@
+streamlit[auth]>=1.42.0
+scapy
+pandas
+plotly
+reportlab
+python-docx
+openpyxl
+requests
